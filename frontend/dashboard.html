@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartMeet Pro - Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <h2>🎥 SmartMeet Pro</h2>
+
+        <button onclick="logout()" class="logout-btn">
+            Logout
+        </button>
+
+    </header>
+
+    <!-- Welcome -->
+
+    <section class="welcome">
+
+        <h1 id="welcomeUser">
+            Welcome
+        </h1>
+
+        <p>
+            Video Conferencing & Timer Tracking System
+        </p>
+
+    </section>
+
+    <!-- Dashboard Cards -->
+
+    <div class="card-container">
+
+        <!-- Create Meeting -->
+
+        <div class="card">
+
+            <h3>🎥 Create Meeting</h3>
+
+            <p>Create a new meeting instantly.</p>
+
+            <button onclick="createMeeting()">
+                Create
+            </button>
+
+        </div>
+
+        <!-- Join Meeting -->
+
+        <div class="card">
+
+            <h3>📹 Join Meeting</h3>
+
+            <input
+                type="text"
+                id="meetingId"
+                placeholder="Enter Meeting ID"
+            >
+
+            <button onclick="joinMeeting()">
+                Join
+            </button>
+
+        </div>
+
+        <!-- Timer -->
+
+        <div class="card">
+
+            <h3>⏱ Timer Tracking</h3>
+
+            <h1 id="timer">
+                00:00:00
+            </h1>
+
+            <button onclick="startTimer()">
+                Start Timer
+            </button>
+
+        </div>
+
+        <!-- Notification -->
+
+        <div class="card">
+
+            <h3>🔔 Notifications</h3>
+
+            <p id="notification">
+                No Notifications
+            </p>
+
+            <button onclick="showNotification()">
+                Test Notification
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Participants -->
+
+    <div class="participants">
+
+        <h2>👥 Participants</h2>
+
+        <ul id="participantList">
+
+            <li>No Participants Joined</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+<script src="js/timer.js"></script>
+<script src="js/notification.js"></script>
+
+</body>
+
+</html>

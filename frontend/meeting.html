@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartMeet Pro Meeting</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="meeting-container">
+
+    <div class="meeting-header">
+        <h2>🎥 SmartMeet Pro Meeting</h2>
+            <input id="username" placeholder="Enter Your Name">
+            <input id="meetingId" placeholder="Enter Meeting Id">
+                  <button onclick="joinMeeting()">
+            Join Meeting
+        </button>
+    </div>
+
+    <div class="video-section">
+
+    <div class="video-box">
+        <video id="localVideo" autoplay muted playsinline></video>
+        <h3>You</h3>
+    </div>
+
+    <div id="remoteVideos" class="remote-videos">
+
+</div>
+
+</div>
+    <div class="meeting-controls">
+
+        <button onclick="toggleMic()">
+            🎤 Mic
+        </button>
+
+        <button onclick="toggleCamera()">
+            📷 Camera
+        </button>
+
+        
+
+        <button onclick="leaveMeeting()">
+            ❌ Leave
+        </button>
+
+    </div>
+
+    <div class="timer-box">
+
+        <h3>Meeting Timer</h3>
+
+        <h1 id="timer">
+            00:00:00
+        </h1>
+
+    </div>
+
+    <div class="notification-box">
+
+        <h3>Notification</h3>
+
+        <p id="notification">
+            Waiting...
+        </p>
+
+    </div>
+    <div class="participants-box">
+
+    <h3>Participants</h3>
+
+    <ul id="participantsList">
+
+    </ul>
+
+</div>
+
+    <div class="chat-box">
+
+        <h3>Chat</h3>
+
+        <div id="chatMessages"></div>
+
+        <input
+            id="chatInput"
+            placeholder="Message">
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<script src="libs/socket.io.min.js"></script>
+
+<script src="js/meeting.js"></script>
+<script src="js/timer.js"></script>
+<script src="js/notification.js"></script>
+
+</body>
+</html>
